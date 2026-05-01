@@ -1,0 +1,57 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #011F3F;
+  color: white;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.container {
+  width: 300px;
+  height: 300px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.btn {
+  width: 140px;
+  height: 140px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Colors */
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: #4cff4c;
+}
+
+.yellow {
+  background-color: #ffff4c;
+}
+
+.blue {
+  background-color: #4c4cff;
+}
+
+/* Click effect */
+.btn:active {
+  opacity: 0.6;
+}
+
+/* Flash effect (for JS later) */
+.flash {
+  background-color: white !important;
+}
+
+.userflash{
+  background-color: orchid;
+}
